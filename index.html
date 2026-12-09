@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZIVI · Carteras, bandoleras y mochilas</title>
+  <meta name="description" content="ZIVI: carteras, bandoleras y mochilas. Mira el catálogo y pide por WhatsApp.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio">
+      <img src="https://catalogo-pi-murex.vercel.app/logo.jpg" alt="" width="44" height="44">
+      <span>ZIVI</span>
+    </a>
+    <form class="busqueda" action="todos.html" role="search">
+      <input type="search" name="q" placeholder="Buscar modelo, precio, tamaño…" aria-label="Buscar por nombre, precio, modelo o tamaño">
+    </form>
+    <nav>
+      <a href="#destacados">Productos</a>      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <div>
+        <p class="sobretitulo">Carteras · Bandoleras · Mochilas</p>
+        <h1>El detalle que completa tu estilo</h1>
+        <p>Modelos para el día a día y para tus salidas. Elige el tuyo y pídelo por WhatsApp.</p>
+        <div class="botones">
+          <a class="boton" href="todos.html">Todos</a>
+          <a class="boton" href="todos.html?ver=carteras">Carteras y Bandoleras</a>
+          <a class="boton" href="todos.html?ver=mochilas">Mochilas</a>
+          <a class="boton claro" href="https://wa.me/595976564360?text=Hola%2C%20quiero%20hacer%20una%20consulta">Escribir por WhatsApp</a>
+        </div>
+      </div>
+      <img src="https://atmcwguttqivgiqvqxsq.supabase.co/storage/v1/object/public/catalogo/1795955981853-Gemini_Generated_Image_ab9h02ab9h02ab9h.jpg" alt="Cartera tote ZIVI color topo">
+    </section>
+
+    <section id="destacados">
+      <h2 id="titulo-carteras">Carteras y Bandoleras</h2>
+      <div id="carteras" class="rejilla"></div>
+      <h2 id="titulo-mochilas">Mochilas</h2>
+      <div id="mochilas" class="rejilla"></div>
+      <p class="centro"><a class="boton" href="https://catalogo-pi-murex.vercel.app/">Ver todo el catálogo</a></p>
+    </section>
+
+    <section>
+      <h2>Por qué comprar en ZIVI</h2>
+      <div class="rejilla ventajas">
+        <article class="nota"><h3>Envíos</h3><p>Enviamos a todo el Paraguay.</p></article>
+        <article class="nota"><h3>Pedido directo</h3><p>Eliges el producto y coordinas la compra por WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <section id="nosotros" class="centro">
+      <h2>Sobre nosotros</h2>
+      <p>Somos una tienda online de carteras y mochilas elegantes.</p>
+    </section>
+
+    <section id="contacto" class="centro">
+      <h2>Contacto</h2>
+      <div class="redes">
+        <a href="https://wa.me/595976564360" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="background:#25d366">
+            <path d="M5 19l1.2-3.6a7.5 7.5 0 1 1 2.7 2.6z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.3 8.2c.4-.4 1-.3 1.2.2l.6 1.4-.6.8c.6 1.3 1.6 2.3 2.9 2.9l.8-.7 1.4.7c.4.2.4.9 0 1.3-.7.8-1.8 1-3 .5-2-.8-3.6-2.5-4.2-4.2-.3-1.1 0-2.1.9-2.9z" fill="#fff"/>
+          </svg>
+          <span>WhatsApp<br>+595 976 564 360</span>
+        </a>
+        <a id="instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4)">
+            <rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/>
+            <circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.7"/>
+            <circle cx="16" cy="8" r="1" fill="#fff"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a id="facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="background:#1877f2">
+            <path d="M13.2 20v-7h2.3l.4-2.8h-2.7V8.5c0-.8.3-1.4 1.5-1.4h1.4V4.7c-.3 0-1.1-.1-2-.1-2.1 0-3.4 1.2-3.4 3.5v2.1H8.4V13h2.3v7z" fill="#fff"/>
+          </svg>
+          <span>Facebook</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 ZIVI</footer>
+
+  <script src="productos.js"></script>
+</body>
+</html>

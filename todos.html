@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZIVI · Todos los productos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-todos>
+  <header class="barra">
+    <a class="marca" href="index.html">
+      <img src="https://catalogo-pi-murex.vercel.app/logo.jpg" alt="" width="44" height="44">
+      <span>ZIVI</span>
+    </a>
+    <form class="busqueda" action="todos.html" role="search">
+      <input type="search" id="buscador" name="q" placeholder="Buscar modelo, precio, tamaño…" aria-label="Buscar por nombre, precio, modelo o tamaño">
+    </form>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 id="titulo">Todos los productos</h2>
+      <div class="filtros">
+        <a class="boton claro" data-ver="" href="todos.html">Todos</a>
+        <a class="boton claro" data-ver="carteras" href="todos.html?ver=carteras">Carteras y Bandoleras</a>
+        <a class="boton claro" data-ver="mochilas" href="todos.html?ver=mochilas">Mochilas</a>
+      </div>
+      <p id="resultado" class="centro" role="status"></p>
+      <div id="todos" class="rejilla"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 ZIVI</footer>
+
+  <script src="productos.js"></script>
+</body>
+</html>
