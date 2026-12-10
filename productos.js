@@ -102,6 +102,7 @@ if (mostrarTodos) {
     }
     document.getElementById("resultado").textContent =
       visibles === 0 ? "No encontramos productos con esa búsqueda." : "";
+    document.getElementById("consultar").hidden = visibles !== 0;
   };
   buscador.addEventListener("input", () => { filtrar(); window.scrollTo({ top: 0 }); });
   buscador.form.addEventListener("submit", e => e.preventDefault());
